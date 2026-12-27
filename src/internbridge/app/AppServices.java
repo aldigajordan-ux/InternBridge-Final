@@ -23,11 +23,11 @@ import internbridge.storage.Repository;
 import java.nio.file.Path;
 
 /**
- * Creates the repositories and services once and connects them.
+ * Creates and connects the repositories and services needed by the program.
  *
- * The console program and the window both start with one of these objects.
- * So they work with the same files and the same rules. This is the only
- * class that knows the data is kept in JSON.
+ * Both the console version and the graphical version use this class
+ * to access the same data and follow the same rules.
+ * This class also handles how data is stored in JSON files.
  */
 public class AppServices {
     private final Path lockFile;
