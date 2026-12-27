@@ -11,11 +11,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * What must happen before anybody uses the data: finish a restore that was
- * stopped, make the backup of today, and copy the samples on a first start.
+ * Handles essential application startup checks, including recovery of
+ * interrupted restores, automatic data backups, and initial sample loading.
  *
- * It prints nothing. It collects messages, because the console prints them
- * and the window shows only the important ones.
+ * Collects status messages and warnings for display in both the console
+ * and desktop interfaces.
  */
 public class StartCheck {
     private final AppServices services;
