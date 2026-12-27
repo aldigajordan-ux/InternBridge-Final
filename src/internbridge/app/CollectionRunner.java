@@ -17,10 +17,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Collecting for the window. CollectionService does the work, as in the
- * console. This class checks the administrator, makes the backup of the day
- * and takes the lock. So two collections can never run at the same time in
- * this folder, wherever they were started.
+ * Coordinates opportunity collection for the application interface.
+ * Verifies administrator permissions, protects existing data with backups,
+ * and manages collection locks to prevent simultaneous collection processes.
  */
 public class CollectionRunner {
     private static final String SWITCHED_OFF = "Not used. " + TelegramSwitch.REASON
