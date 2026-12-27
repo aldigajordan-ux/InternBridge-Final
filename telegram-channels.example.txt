@@ -1,0 +1,8 @@
+# Channels that agreed to work with InternBridge, one per line.
+# Lines that start with # are ignored.
+#
+# Write the name of a public channel, for example:
+#   @my_test_channel
+# or the number of a private channel, for example:
+#   -1001234567890
+# (If a channel is missing here, collect prints its name and number.)

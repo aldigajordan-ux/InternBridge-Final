@@ -1,0 +1,28 @@
+KIND: REAL
+
+# How to fill in this file
+#
+# 1. Use only real public announcements. Copy the text exactly, with emojis
+#    and empty lines. Remove personal names and phone numbers.
+# 2. DATE is the day on which the post was published: year-month-day.
+# 3. Write the ANSWER yourself, from the post, BEFORE you run the program.
+#    Write Not stated if the post does not say it. For the deadline, write the
+#    date as 2027-01-08, or Unclear if a person cannot be sure either.
+# 4. A post with several jobs has several ANSWER parts, in the same order.
+# 5. A greeting or an advert has the line --- NOTHING instead of an ANSWER.
+# 6. Take different channels, and also messy posts.
+#
+# Lines that begin with # are ignored outside of a text. Copy this for each
+# post and take the # signs away:
+#
+# === POST
+# DATE: 2026-12-20
+# SOURCE: @channel
+# --- TEXT
+# (the announcement)
+# --- ANSWER
+# Title: 
+# Organization: 
+# Location: 
+# Deadline: 
+# Link: 

@@ -1,0 +1,204 @@
+[
+  {
+    "id": "sample-1",
+    "title": "Electrical Engineering Intern",
+    "organization": "Example Power PLC",
+    "type": "INTERNSHIP",
+    "arrangement": "ON_SITE",
+    "audience": "CURRENT_STUDENTS",
+    "country": "Ethiopia",
+    "field": "Engineering",
+    "city": "Addis Ababa",
+    "duration": "3 months",
+    "deadline": "2027-02-15",
+    "eligibility": "Third-year students or above",
+    "requiredSkills": [
+      "Circuit analysis",
+      "AutoCAD"
+    ],
+    "applicationLink": "https://example.com/apply/1",
+    "description": "Help the maintenance team test and document substation equipment.",
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/1",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  },
+  {
+    "id": "sample-2",
+    "title": "Software Development Intern",
+    "organization": "Example Tech Solutions",
+    "type": "INTERNSHIP",
+    "arrangement": "HYBRID",
+    "audience": "STUDENTS_AND_GRADUATES",
+    "country": "Ethiopia",
+    "field": "Computer Science",
+    "city": "Addis Ababa",
+    "duration": "6 months",
+    "deadline": "2027-01-31",
+    "requiredSkills": [
+      "Java",
+      "SQL"
+    ],
+    "applicationLink": "https://example.com/apply/2",
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/2",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  },
+  {
+    "id": "sample-3",
+    "title": "Finance Internship Program",
+    "organization": "Example Bank S.C.",
+    "type": "INTERNSHIP",
+    "arrangement": "ON_SITE",
+    "audience": "RECENT_GRADUATES",
+    "country": "Ethiopia",
+    "field": "Finance",
+    "city": "Adama",
+    "deadline": "2027-01-20",
+    "eligibility": "Bachelor's degree completed within the last three years",
+    "applicationLink": "https://example.com/apply/3",
+    "requiredSkills": [],
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/3",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  },
+  {
+    "id": "sample-4",
+    "title": "Graduate Trainee - Production",
+    "organization": "Example Beverages",
+    "type": "GRADUATE_TRAINEE",
+    "arrangement": "ON_SITE",
+    "audience": "RECENT_GRADUATES",
+    "country": "Ethiopia",
+    "field": "Engineering",
+    "city": "Bedele",
+    "deadline": "2027-03-01",
+    "requiredSkills": [],
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/4",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  },
+  {
+    "id": "sample-5",
+    "title": "Community Health Data Intern",
+    "organization": "Example Health Foundation",
+    "type": "INTERNSHIP",
+    "arrangement": "ON_SITE",
+    "audience": "NOT_STATED",
+    "country": "Ethiopia",
+    "field": "Health",
+    "city": "Hawassa",
+    "requiredSkills": [
+      "Excel"
+    ],
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/5",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  },
+  {
+    "id": "sample-6",
+    "title": "የሶፍትዌር ልምምድ",
+    "organization": "Example Tech Solutions",
+    "type": "INTERNSHIP",
+    "arrangement": "ON_SITE",
+    "audience": "CURRENT_STUDENTS",
+    "country": "Ethiopia",
+    "field": "Computer Science",
+    "city": "Bahir Dar",
+    "deadline": "2027-02-01",
+    "description": "Sample listing with an Amharic title, to check that Amharic text is stored correctly.",
+    "requiredSkills": [],
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/6",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  },
+  {
+    "id": "sample-7",
+    "title": "Remote Research Assistant",
+    "organization": "Example Global Institute",
+    "type": "FREELANCE",
+    "arrangement": "REMOTE",
+    "audience": "STUDENTS_AND_GRADUATES",
+    "field": "Research",
+    "deadline": "2027-01-10",
+    "requiredSkills": [
+      "Writing",
+      "Excel"
+    ],
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/7",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  },
+  {
+    "id": "sample-8",
+    "title": "Summer Laboratory Internship",
+    "organization": "Example University",
+    "type": "INTERNSHIP",
+    "arrangement": "ON_SITE",
+    "audience": "CURRENT_STUDENTS",
+    "country": "Ethiopia",
+    "field": "Science",
+    "city": "Jimma",
+    "deadline": "2026-09-01",
+    "description": "Sample listing with an old deadline, to check that expired listings are recognized.",
+    "requiredSkills": [],
+    "dateCollected": "2026-12-22",
+    "sources": [
+      {
+        "sourceName": "Sample data",
+        "link": "https://example.com/listing/8",
+        "dateSeen": "2026-12-22"
+      }
+    ],
+    "needsReview": false,
+    "hidden": false
+  }
+]

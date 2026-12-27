@@ -1,0 +1,6 @@
+# Windows needs its own line ends in .bat files, and Linux in .sh files.
+*       text=auto
+*.bat   text eol=crlf
+*.sh    text eol=lf
+*.jar   binary
+*.png   binary

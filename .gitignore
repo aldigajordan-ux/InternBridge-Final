@@ -1,0 +1,29 @@
+# Private: accounts, password hashes, records and their copies
+data/
+backups/
+data-*/
+
+# Private: the channels that you approved, and anything with a secret
+telegram-channels.txt
+.env
+*.token
+*.secret
+
+# Made by the program or the compiler
+out/
+out-test/
+bin/
+*.class
+collection-log.txt
+
+# Editors and the operating system
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+Thumbs.db
+desktop.ini
+.DS_Store
+telegram-collector.txt
