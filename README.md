@@ -21,7 +21,7 @@ Ordinary listings appear by themselves. Nobody has to approve them.
 
 ## Install
 
-You need **JDK 21 or newer**. Check with `javac -version`. If it is missing, install it, for example from
+You need **JDK 21 or newer**. Check with `javac -version`. If it is missing, you can install it, for example from
 [Adoptium](https://adoptium.net), and open a new Command Prompt.
 
     git clone <address of this repository>
@@ -30,7 +30,7 @@ Or unzip the project. Nothing else has to be installed: the three libraries are 
 
 ## Run
 
-| | Windows | macOS |
+| | Windows | Linux or macOS |
 |---|---|---|
 | **Start the window** | double-click `run-gui.bat` | `sh run-gui.sh` |
 | Run the tests | double-click `test.bat` | `sh test.sh` |
