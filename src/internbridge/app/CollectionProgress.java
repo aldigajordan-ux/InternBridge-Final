@@ -3,6 +3,7 @@ package internbridge.app;
 import internbridge.model.SourceState;
 
 /** Whoever wants to know how far a collection is, implements this. */
+/** this also explain how one part of the collection work*/
 public interface CollectionProgress {
     /** Called before each source, for example "OpenIntern", 1, 3. */
     void sourceStarted(String name, int number, int all);
