@@ -1,8 +1,6 @@
 # InternBridge
 
-InternBridge helps students in Ethiopia to find internships and first jobs, and to keep track of their
-applications. It collects announcements from more than one source, reads the details, joins duplicates and
-shows where every listing came from.
+InternBridge helps students all over the World especially Ethiopian to find internships and first jobs, and to keep track of their applications. It collects announcements from more than one source, reads the details, joins duplicates and shows where every listing came from.
 
 A university project in **Java 21** with a window (Swing), a console program and JSON files. No database and
 no framework.
@@ -32,7 +30,7 @@ Or unzip the project. Nothing else has to be installed: the three libraries are 
 
 ## Run
 
-| | Windows | Linux or macOS |
+| | Windows | macOS |
 |---|---|---|
 | **Start the window** | double-click `run-gui.bat` | `sh run-gui.sh` |
 | Run the tests | double-click `test.bat` | `sh test.sh` |
