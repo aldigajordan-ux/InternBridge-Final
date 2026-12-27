@@ -12,11 +12,12 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Which real sources can be used in this folder now. Telegram is left out
- * when it is not set up or switched off. OpenIntern needs no settings.
+ * Manages the available opportunity sources based on the application's
+ * current configuration. Enables or disables Telegram integrations according
+ * to their settings while keeping the OpenIntern source available.
  *
- * The console (collect.bat) and the window both ask this class. It never
- * shows a bot token: TelegramSettings only says whether one is missing.
+ * Shared by both the console and desktop interfaces to maintain consistent
+ * source configuration and protect sensitive bot credentials.
  */
 public class RealSources {
     private final List<OpportunitySource> sources = new ArrayList<>();
