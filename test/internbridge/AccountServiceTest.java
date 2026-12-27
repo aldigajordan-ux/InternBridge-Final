@@ -41,7 +41,7 @@ public class AccountServiceTest {
         folder.toFile().delete();
     }
 
-    /** New objects on the same files, as if the program was restarted. */
+ /** Recreates the account service using existing storage files to verify data persistence after restarting the application. */
     private AccountService restart() {
         return new AccountService(
                 new JsonRepository<>(folder.resolve("students.json"), Student[].class),
