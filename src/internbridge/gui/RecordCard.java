@@ -10,7 +10,7 @@ import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.SwingConstants;
 
-/** One saved listing or one application in the list on the left. */
+/** One saved listing or one application in the list is on the left . */
 class RecordCard extends ChoiceCard {
     private static final Color BLUE = new Color(0x1A427A);
     private static final Color PALE_BLUE = new Color(0xDCE8F6);
@@ -53,7 +53,7 @@ class RecordCard extends ChoiceCard {
                 return Theme.sign(text, Theme.PALE_RED, Theme.RED);
             case APPLIED:
             case WITHDRAWN:
-                return Theme.sign(text, Theme.PALE_GREY, Theme.INK);
+                return Theme.sign(text, Theme.PALE_Grey, Theme.INK);
             default:   // still open, so it deserves attention
                 return Theme.sign(text, PALE_BLUE, BLUE);
         }
