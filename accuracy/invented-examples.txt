@@ -1,48 +1,48 @@
 KIND: INVENTED
 
-=== POST
+POST
 DATE: 2026-12-20
 SOURCE: made up for testing the tool
---- TEXT
+TEXT
 Vacancy Announcement
 Position: Java Intern
 Company: Example Tech
 Location: Addis Ababa, Ethiopia
 Deadline: Tahsas 30, 2019 E.C.
 Apply: https://example.com/java
---- ANSWER
+ANSWER
 Title: Java Intern
 Organization: Example Tech
 Location: Addis Ababa, Ethiopia
 Deadline: 2027-01-08
 Link: https://example.com/java
 
-=== POST
+POST
 DATE: 2026-12-20
 SOURCE: made up for testing the tool
---- TEXT
+TEXT
 1. Accountant
 Deadline: 20/04/2019 E.C.
 2. Driver
 Deadline: January 5, 2027
 
 Send your CV to jobs@example.com
---- ANSWER
+ANSWER
 Title: Accountant
 Organization: Not stated
 Location: Not stated
 Deadline: Unclear
 Link: jobs@example.com
---- ANSWER
+ANSWER
 Title: Driver
 Organization: Not stated
 Location: Adama
 Deadline: 2027-01-06
 Link: jobs@example.com
 
-=== POST
+POST
 DATE: 2026-12-20
 SOURCE: made up for testing the tool
---- TEXT
+TEXT
 Good morning everybody!
---- NOTHING
+NOTHING
