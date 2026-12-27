@@ -1,4 +1,4 @@
-# Private: accounts, password hashes, records and their copies
+# Exclude sensitive user data, credentials, and backup files from version control
 data/
 backups/
 data-*/
