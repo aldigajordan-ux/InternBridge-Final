@@ -6,14 +6,16 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * One internship, job, scholarship or other opportunity.
+ * Represents an internship, job, scholarship, or other opportunity
+ * available to students through the InternBridge platform.
  *
- * Only the ID and the title are required. Announcements often leave things
- * out, so every other text or date may be null, and null always means
- * "the announcement did not say". We never invent a value to fill a gap.
+ * Stores essential opportunity information, including its title,
+ * organization, description, location, eligibility, application deadline,
+ * required skills, and source references. Missing information remains
+ * unspecified rather than being filled with assumed values.
  *
- * There are no Internship or Scholarship subclasses. They would have the
- * same fields and methods, so the category is an enum field instead.
+ * Opportunity categories are managed through an enum to maintain a
+ * consistent data structure across different types of listings.
  */
 public class Opportunity implements Identifiable {
     private static final String HOME_COUNTRY = "Ethiopia";
