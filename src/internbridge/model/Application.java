@@ -4,12 +4,11 @@ import internbridge.exception.InvalidInputException;
 import java.time.LocalDate;
 
 /**
- * A student's record of an application made outside InternBridge.
+ * Represents a student's application to an opportunity outside InternBridge.
  *
- * It exists only because the student said "I applied". Opening a link
- * never creates one. The status is private and has no setter. It changes
- * through changeStatus (the normal next step) or correctStatus (fixing a
- * mistake). The ID, the notes and the application date always stay.
+ * Stores application details, including the student, opportunity, status,
+ * notes, and application dates. Status updates are managed through dedicated
+ * methods to maintain valid application progress and allow corrections.
  */
 public class Application implements Identifiable {
     private String id;
