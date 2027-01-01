@@ -88,7 +88,7 @@ class AdminDashboard extends JPanel implements ActionListener {
             try {
                 found.sources = services.getCollector().findSources(person);
             } catch (InvalidInputException | DataStorageException e) {
-                found.sourcesProblem = "The sources cannot be shown. " + e.getMessage();
+                found.sourcesProblem = "The sources cannot be Seen. " + e.getMessage();
             }
             return found;
         }
@@ -105,7 +105,7 @@ class AdminDashboard extends JPanel implements ActionListener {
         protected void failed(String problem) {
             if (this == newest) {
                 column.removeAll();
-                addProblem("The dashboard cannot be shown. " + problem);
+                addProblem("The dashboard cannot be seen. " + problem);
                 revalidate();
             }
         }
